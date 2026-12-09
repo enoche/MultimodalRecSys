@@ -115,6 +115,7 @@ A curated list of awesome multimodal recommendation resources (***code first***:
 
 ### Image-based Recommendation
 - [CausalRec: Causal Inference for Visual Debiasing in Visually-Aware Recommendation](https://arxiv.org/abs/2107.02390) - Ruihong Qiu, Sen Wang, Zhi Chen, Hongzhi Yin, and Zi Huang. **MM, Oct 2021** | [`[pdf]`](https://arxiv.org/pdf/2107.02390.pdf) | [`[code]`](https://github.com/RuihongQiu/cornac/tree/master/cornac/models/causalrec)
+- [CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA](https://arxiv.org/abs/2104.06885) - Yutao Chen, Yuxuan Zhang, Zhongrui Huang, Zhenyao Luo, Jinpeng Chen. **arXiv, Apr 2021**
 - [VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback](https://ojs.aaai.org/index.php/AAAI/article/view/9973) - Ruining He, Julian McAuley. **AAAI, Feb 2016** | [`[pdf]`](https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/11914/11576) | [`[code]`](https://github.com/arogers1/VBPR)
 
 
